@@ -9,4 +9,4 @@ Verwendete Technologien:
 - JavaScript
 - Fetch API: https://jsonplaceholder.typicode.com/todos
 
-Für die Umsetzung wurden ChatGPT unterstützend verwendet, insbesondere für Strukturierung der Anwendung, Verbesserung des CSS-Designs, Unterstützung bei JavaScript-Logik und Fehlerbehandlung.
+Für die Umsetzung wurde ChatGPT unterstützend verwendet, insbesondere für Strukturierung der Anwendung, Verbesserung des CSS-Designs, Unterstützung bei JavaScript-Logik und Fehlerbehandlung.
